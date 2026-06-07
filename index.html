@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SnackyAI Global</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="logo">Snacky<span>AI</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#ai">AI Assistant</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Healthy Snacks Powered by AI</h1>
+
+      <p>
+        Discover healthy, delicious and smart snacks designed for modern lifestyles.
+      </p>
+
+      <button onclick="document.getElementById('products').scrollIntoView({ behavior: 'smooth' })">
+        Explore Products
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <h2>About SnackyAI</h2>
+
+    <p>
+      SnackyAI is a food technology company founded in 2026. Our mission is to
+      combine nutrition and artificial intelligence to create healthier snack
+      experiences for everyone.
+    </p>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats">
+    <div class="stat-box">
+      <h3>50+</h3>
+      <p>Healthy Products</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>10K+</h3>
+      <p>Happy Customers</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>25</h3>
+      <p>Partners</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>2026</h3>
+      <p>Founded</p>
+    </div>
+  </section>
+
+
+  <!-- ================= SMART AI PICKS ================= -->
+<section class="smart-picks" id="smart">
+
+  <h2>⚡ Smart AI Recommendations</h2>
+
+  <p class="sub">
+    Tell SnackyAI what you need and get instant personalized snack picks.
+  </p>
+
+  <!-- QUICK ACTION BUTTONS -->
+  <div class="quick-actions">
+
+    <button onclick="quickPick('energy')">⚡ Need Energy</button>
+    <button onclick="quickPick('protein')">💪 Build Muscle</button>
+    <button onclick="quickPick('diet')">🥗 Diet Plan</button>
+    <button onclick="quickPick('focus')">🧠 Focus Boost</button>
+    <button onclick="quickPick('sweet')">🍫 Sweet Craving</button>
+
+  </div>
+
+  <!-- DYNAMIC RESULT BOX -->
+  <div class="recommendation-box" id="recommendBox">
+    <p>Click a button to get AI recommendation ✨</p>
+  </div>
+
+</section>
+
+
+
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="products" id="products">
+    <h2>Our Premium Snacks</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80" />
+        <h3>Protein Bar</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$4.99</p>
+        <p class="desc">High protein healthy snack.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=800&q=80" />
+        <h3>Healthy Chips</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$3.99</p>
+        <p class="desc">Low fat crunchy chips.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=800&q=80" />
+        <h3>Granola Mix</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$5.49</p>
+        <p class="desc">Natural oats and fruits.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" />
+        <h3>Nut Mix</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$6.99</p>
+        <p class="desc">Healthy mixed nuts.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=80" />
+        <h3>Energy Bites</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$4.49</p>
+        <p class="desc">Instant energy boost.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=800&q=80" />
+        <h3>Fruit Snacks</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$4.29</p>
+        <p class="desc">Naturally dried fruits.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" />
+        <h3>Dark Chocolate Bites</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$4.79</p>
+        <p class="desc">Healthy dark chocolate rich in antioxidants.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" />
+        <h3>Coconut Energy Balls</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">$4.99</p>
+        <p class="desc">Natural coconut bites packed with energy and healthy fats for a quick boost.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="features" id="features">
+    <h2>Why Choose SnackyAI?</h2>
+
+    <div class="feature-grid">
+      <div>🤖 AI Personalized Nutrition</div>
+      <div>🌿 Natural Ingredients</div>
+      <div>⚡ Healthy Energy</div>
+      <div>🌍 Sustainable Production</div>
+    </div>
+  </section>
+
+  <!-- ================= AI ================= -->
+  <section class="ai" id="ai">
+    <h2>Snack Recommendation AI</h2>
+
+    <div class="chat" id="chat"></div>
+
+    <div class="input-box">
+      <input type="text"
+             id="input"
+             placeholder="I need energy, protein, chocolate..." />
+
+      <button onclick="send()">Ask AI</button>
+    </div>
+  </section>
+
+  <!-- ================= TEAM ================= -->
+  <section class="team">
+    <h2>Our Team</h2>
+
+    <div class="team-grid">
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" />
+        <h3>Sarah Johnson</h3>
+        <p>CEO</p>
+      </div>
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" />
+        <h3>Michael Smith</h3>
+        <p>Nutrition Expert</p>
+      </div>
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" />
+        <h3>Emily Brown</h3>
+        <p>AI Specialist</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials">
+    <h2>Customer Reviews</h2>
+
+    <div class="testimonial-grid">
+
+      <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>Excellent healthy snacks and amazing quality.</p>
+      </div>
+
+      <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>The AI assistant helped me choose the perfect snack.</p>
+      </div>
+
+      <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>Modern design and delicious products.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="newsletter">
+    <h2>Subscribe</h2>
+    <p>Get updates about new products and offers.</p>
+
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="social">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-x-twitter"></i>
+      <i class="fab fa-linkedin"></i>
+    </div>
+
+    <p>info@snackyai.com</p>
+  </section>
+
+  <!-- ================= CONTACT INFO ================= -->
+  <section class="contact-info">
+
+    <div class="info-card">
+      <i class="fas fa-location-dot"></i>
+      <h3>Head Office</h3>
+      <p>Riga, Latvia</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fas fa-envelope"></i>
+      <h3>Email</h3>
+      <p>info@snackyai.com</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fas fa-phone"></i>
+      <h3>Phone</h3>
+      <p>+371 000 000 000</p>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>© 2026 SnackyAI Global Company</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
